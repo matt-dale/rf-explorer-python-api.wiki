@@ -1,1 +1,1 @@
-Welcome to the rf-explorer-python-api wiki!
+Please use this package: https://github.com/RFExplorer/RFExplorer-for-Python/wiki
